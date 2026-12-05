@@ -275,7 +275,7 @@ ol {
   white-space: nowrap;
 }
 
-/* Кастомный скроллбар */
+/* Полоса прокрутки списка видео */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
